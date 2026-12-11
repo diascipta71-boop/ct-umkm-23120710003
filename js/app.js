@@ -1,13 +1,13 @@
 /*
- * app.js: aplikasi contoh "Catatan".
+ * app.js: aplikasi contoh "Barbershop-23120710003".
  * Alurnya selalu sama:  STATE (data)  ->  RENDER (tampilan)  ->  EVENTS (aksi pengguna)
  * Setiap aksi mengubah data lewat db, lalu memanggil render() lagi.
  */
 
 // ===== 1. PENGATURAN =====
-// GANTI prefix dengan nama aplikasimu (misalnya 'laundry-ani') supaya datanya terpisah.
+// GANTI prefix dengan nama aplikasimu (misalnya 'Barbershop-23120710003') supaya datanya terpisah.
 // Samakan juga nilai "app" di data/sample.json, karena impor menolak file aplikasi lain.
-const db = CTStorage.open('catatan-demo');
+const db = CTStorage.open('Barbershop-23120710003');
 const COLLECTION = 'catatan';
 const SAMPLE_URL = 'data/sample.json';
 
